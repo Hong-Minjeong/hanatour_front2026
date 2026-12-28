@@ -33,7 +33,7 @@ function AdminLogin() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const res = await axios.post('http://localhost:9070/admin/login', {
+      const res = await axios.post('https://port-0-hanatour-back-my70aku36714af30.sel3.cloudtype.app/admin/login', {
         username: form.username,
         password: form.password
       });
