@@ -39,7 +39,7 @@ function Login({ setMember }) {
     }
 
     try {
-      const res = await axios.post("https://port-0-hanatour-back-my70aku36714af30.sel3.cloudtype.app/members/login", {
+      const res = await axios.post("http://localhost:9070/members/login", {
         login_id: trimmedId,
         password: trimmedPw,
       });
