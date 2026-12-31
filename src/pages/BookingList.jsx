@@ -185,7 +185,7 @@ function normalizeServerBooking(row) {
     route: formatPeopleRoute(row),
     bookingNumber: row.reservation_no || String(row.reservation_id),
     isOpen: false,
-    itinerary: makeItinerary(row.product_id),
+    itinerary: makeItinerary(row.period_text),
     productPrice,
     discountPrice,
     totalPrice,
