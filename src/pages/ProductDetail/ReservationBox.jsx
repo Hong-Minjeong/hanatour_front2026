@@ -220,7 +220,7 @@ function ReservationBox({ product, pkg }) {
                 onClick={() => changeCount(p.key, 1)}
                 disabled={
                   !p.price ||
-                  (p.key !== 'infant' && count.adult + count.child >= product.seats)
+                  count.adult + count.child + count.infant >= product.seats //전체 인원수를 더해 남은 좌석안에서 선택 가능하도록
                 }
               >
                 +
